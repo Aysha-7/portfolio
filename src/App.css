@@ -1,38 +1,181 @@
-.App {
+/* === BACKGROUND WITH RADIAL GRADIENT CIRCLES === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at 20% 20%, rgba(255, 200, 200, 0.6), transparent 40%),
+              radial-gradient(circle at 80% 30%, rgba(200, 220, 255, 0.5), transparent 50%),
+              radial-gradient(circle at 40% 80%, rgba(180, 255, 210, 0.5), transparent 50%),
+              #fdfdfd; /* base background */
+  background-attachment: fixed;
+  color: #222;
+}
+
+/* === HERO SECTION === */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 40px;
+  gap: 40px;
+}
+
+.hero-left {
+  max-width: 50%;
+  text-align: left;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #1d1d1f;
+  margin-bottom: 15px;
+}
+
+.hero-sub {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background: #1d1d1f;
+  color: #fff;
+  padding: 14px 34px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.hero-btn:hover {
+  background: #333;
+}
+
+/* Placeholder for image */
+.hero-right {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+/* === Projects Section === */
+.projects-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.project-card {
+  flex: 1;
+  min-width: 220px;
+  max-width: 280px;
+  padding: 20px;
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.project-card:hover {
+  transform: translateY(-8px);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.project-card a {
+  display: inline-block;
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+/* Colors */
+.project-card.red { background: linear-gradient(135deg, #ff6b6b, #ff8e53); }
+.project-card.yellow { background: linear-gradient(135deg, #f9d423, #ff4e50); }
+.project-card.purple { background: linear-gradient(135deg, #7f7fd5, #86a8e7, #91eae4); }
+
+/* === Connect Section === */
+.phone-section {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.phone-preview {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.phone {
+  width: 200px;
+  height: 400px;
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.phone img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.phone p {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #333;
+}
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+.about {
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-top: 15px;
+}
+.phone-box {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  text-decoration: none; /* removes link underline */
+  color: inherit; /* keeps text color normal */
+  transition: transform 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.phone-box:hover {
+  transform: translateY(-6px);
 }
